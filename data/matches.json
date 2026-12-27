@@ -1,0 +1,27 @@
+{
+  "season": 2027,
+  "rounds": 39,
+  "opening": "",
+  "matches": [],
+  "example": {
+    "r": 22, "date": "2026-08-15", "time": "19:30", "home": true, "opp": "수원FC", "venue": "빅버드", "crowd": 21153, "f": 2, "a": 2,
+    "formation": "4-4-2", "oppFormation": "4-5-1",
+    "lineup": [[30, "김준홍"], [92, "이상민"], [20, "홍정호"], [5, "고종현"], [27, "이건희"], ["", "브루노 실바"], [14, "정호연"], [24, "고승범"], [7, "페신"], [10, "헤이스"], [90, "김결"]],
+    "events": [
+      {"m": "5", "us": true, "t": "goal", "who": "페신", "x": "도움 헤이스"},
+      {"m": "45+1", "us": false, "t": "goal", "who": "정승배"},
+      {"m": "49", "us": false, "t": "goal", "who": "구본철"},
+      {"m": "60", "us": true, "t": "sub", "who": "두비츠카스", "x": "김결 대신"},
+      {"m": "62", "us": true, "t": "goal", "who": "고승범"},
+      {"m": "63", "us": true, "t": "sub", "who": "강현묵, 강성진", "x": "헤이스, 페신 대신"},
+      {"m": "76", "us": true, "t": "sub", "who": "김민우, 한현서", "x": "이상민, 홍정호 대신"}
+    ],
+    "tactic": {
+      "sum": "앞의 네 명이 한 줄로 서는 압박으로 일찍 앞섰지만, 동점골을 내준 뒤 과감한 전진 패스가 줄었습니다.",
+      "points": ["수비할 때는 4-2-4로 서서 상대의 첫 패스를 측면으로 몰았습니다.", "페신과 헤이스가 주고받은 빠른 공격이 선제골이 됐습니다.", "두 번째 골은 프리킥 뒤 흘러나온 공에서 나왔습니다."],
+      "good": "상대 진영에서 시작한 압박",
+      "bad": "세트피스 뒤 흘러나온 공을 놓친 수비"
+    },
+    "src": [["풋볼리스트", "https://www.footballist.co.kr/news/articleView.html?idxno=213628"], ["오마이스타", "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003259509"], ["포포투", "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=96411"]]
+  }
+}
