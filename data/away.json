@@ -1,0 +1,886 @@
+{
+ "checked": "2026-12-27",
+ "from": "광교중앙역",
+ "rail": "수원역에서 출발하는 새 KTX 노선이 2027년 상반기 개통을 목표로 하고 있습니다. 열리면 부산·광주 방면 기차가 늘어날 예정입니다.",
+ "teams": [
+  {
+   "name": "FC서울",
+   "alias": [
+    "서울"
+   ],
+   "stadium": "서울월드컵경기장",
+   "addr": "서울 마포구 월드컵로 240",
+   "km": 40,
+   "time": "1시간",
+   "pick": "지하철",
+   "why": "경기장 주차장이 붐비고 역이 경기장 바로 앞입니다.",
+   "ways": [
+    [
+     "지하철",
+     "신분당선으로 신사역까지 간 뒤 3호선 약수역에서 6호선으로 갈아타고 월드컵경기장역에서 내립니다. 역에서 경기장까지 40m입니다."
+    ],
+    [
+     "자가용",
+     "경기장 주차장 대신 평화의공원이나 난지천공원 주차장을 노리는 편이 낫습니다."
+    ]
+   ],
+   "seat": "남쪽 골대 뒤(S석)",
+   "ticket": {
+    "sell": "티켓링크",
+    "url": "https://www.ticketlink.co.kr/",
+    "rule": ""
+   },
+   "tips": [
+    "킥오프 1시간 30분에서 2시간 전에 도착하면 여유롭습니다.",
+    "퇴장하면 다시 들어올 수 없다는 안내가 있었으니(2023년) 음식은 들어가기 전에 준비하세요.",
+    "북측광장에 푸드트럭과 편의점이 있습니다.",
+    "경기 뒤에는 6호선으로 세 정거장인 합정역 쪽이 식당이 많습니다."
+   ],
+   "food": [
+    [
+     "바삭마차",
+     "등심·치즈 돈까스",
+     "망원시장 입구"
+    ],
+    [
+     "망원떡갈비",
+     "떡갈비, 오리바베큐",
+     "망원시장"
+    ],
+    [
+     "명성족발",
+     "미니족발",
+     "월드컵시장 초입"
+    ]
+   ],
+   "src": [
+    [
+     "2026 예매처 안내(K League United)",
+     "http://www.kleagueunited.com/2026/01/buying-tickets-and-football-guide-in.html"
+    ],
+    [
+     "역에서 경기장까지 거리(Yahoo)",
+     "https://ca.sports.yahoo.com/news/far-every-k-league-stadium-000000093.html"
+    ],
+    [
+     "경기장 안내(K League United, 2023년)",
+     "http://www.kleagueunited.com/2023/03/groundhoppers-guide-to-seoul-world-cup.html"
+    ],
+    [
+     "경기장 먹거리(서울메이트, 2023년)",
+     "https://maily.so/seoulmate/posts/e9o04lkqr8w"
+    ],
+    [
+     "망원시장 맛집(2026년 9월)",
+     "https://maily.so/soojongchul/posts/l1zqyldnr5x"
+    ]
+   ]
+  },
+  {
+   "name": "대전 하나 시티즌",
+   "alias": [
+    "대전",
+    "대전하나"
+   ],
+   "stadium": "대전월드컵경기장",
+   "addr": "대전 유성구 월드컵대로 32",
+   "km": 135,
+   "time": "1시간 50분",
+   "pick": "자가용 또는 기차",
+   "why": "차로 두 시간 안쪽이고, 기차는 대전역에서 지하철로 바로 이어집니다.",
+   "ways": [
+    [
+     "자가용",
+     "경부고속도로와 호남고속도로지선을 타고 유성 나들목으로 나갑니다."
+    ],
+    [
+     "기차",
+     "수원역에서 대전역까지 간 뒤 대전 지하철 1호선 월드컵경기장역에서 내립니다. 역에서 경기장까지 약 760m입니다."
+    ]
+   ],
+   "seat": "",
+   "ticket": {
+    "sell": "구단 홈페이지",
+    "url": "https://www.dhcfc.kr/",
+    "rule": ""
+   },
+   "tips": [
+    "대전역에서 내리면 성심당 본점을 들르기 좋습니다. 주말에는 줄이 길 수 있으니 시간을 넉넉히 잡으세요.",
+    "2026년에는 기차로 온 관람객을 위한 빵집 투어가 있었습니다. 2027년에도 하는지는 구단 소식을 확인하세요."
+   ],
+   "food": [
+    [
+     "온천칼국수",
+     "쭈꾸미볶음, 칼국수",
+     "유성구 온천북로59번길 2"
+    ],
+    [
+     "대동식당",
+     "김치찌개",
+     "대전"
+    ],
+    [
+     "성심당",
+     "튀김소보로 등 빵",
+     "대전역 근처 은행동"
+    ]
+   ],
+   "src": [
+    [
+     "2026 예매처 안내(K League United)",
+     "http://www.kleagueunited.com/2026/01/buying-tickets-and-football-guide-in.html"
+    ],
+    [
+     "역에서 경기장까지 거리(Yahoo)",
+     "https://ca.sports.yahoo.com/news/far-every-k-league-stadium-000000093.html"
+    ],
+    [
+     "구단별 맛집(서울메이트, 2023년)",
+     "https://maily.so/seoulmate/posts/854b4bfd"
+    ],
+    [
+     "빵집 투어(위키트리)",
+     "https://www.wikitree.co.kr/articles/1166059"
+    ],
+    [
+     "수원발 KTX 일정(아시아투데이)",
+     "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005503"
+    ]
+   ],
+   "rail": true
+  },
+  {
+   "name": "울산 HD",
+   "alias": [
+    "울산"
+   ],
+   "stadium": "울산문수축구경기장",
+   "addr": "울산 남구 문수로 44",
+   "km": 360,
+   "time": "4시간",
+   "pick": "고속열차",
+   "why": "차로는 왕복 여덟 시간 가까이 걸립니다.",
+   "ways": [
+    [
+     "고속열차",
+     "동탄역이나 광명역에서 울산역(통도사)까지 간 뒤 5004번 버스를 탑니다. 버스로 약 45분입니다."
+    ],
+    [
+     "자가용",
+     "주차장은 넓지만 경기 직후 많이 막힙니다."
+    ]
+   ],
+   "seat": "북서쪽 관중석(N석 쪽)",
+   "ticket": {
+    "sell": "티켓링크",
+    "url": "https://www.ticketlink.co.kr/",
+    "rule": "예전 안내로는 경기 3일 전 낮 12시",
+    "days": [
+     3
+    ]
+   },
+   "tips": [
+    "울산역은 시내에서 18km 떨어져 있습니다. 돌아오는 막차 시간을 먼저 정하고 예매하세요.",
+    "저녁 경기면 하룻밤 묵는 일정이 편합니다."
+   ],
+   "food": [
+    [
+     "울산언양불고기",
+     "언양불고기",
+     "남구 월평로 205"
+    ],
+    [
+     "싱귤러커피 울산본점",
+     "커피",
+     "남구 대학로1번길 3-35"
+    ]
+   ],
+   "src": [
+    [
+     "역에서 경기장까지 거리(Yahoo)",
+     "https://ca.sports.yahoo.com/news/far-every-k-league-stadium-000000093.html"
+    ],
+    [
+     "경기장 안내(K League United, 2023년)",
+     "http://www.kleagueunited.com/2023/09/groundhoppers-guide-to-ulsan-munsu.html"
+    ],
+    [
+     "구단별 맛집(서울메이트, 2023년)",
+     "https://maily.so/seoulmate/posts/w6ov8wj7rk5"
+    ],
+    [
+     "예매 시점 모음",
+     "https://sites.google.com/view/kleaguebooking"
+    ]
+   ]
+  },
+  {
+   "name": "강원FC",
+   "alias": [
+    "강원"
+   ],
+   "stadium": "강릉하이원아레나 또는 춘천송암스포츠타운",
+   "addr": "경기마다 다름",
+   "km": 220,
+   "time": "2시간 40분(강릉)",
+   "pick": "강릉은 KTX, 춘천은 자가용",
+   "why": "2027년 홈경기를 강릉과 춘천에서 나눠 치르기로 해서 장소부터 확인해야 합니다.",
+   "ways": [
+    [
+     "강릉",
+     "서울역이나 청량리역에서 KTX로 강릉역까지 갑니다. 역에서 경기장까지 1.3km, 걸어서 약 20분입니다."
+    ],
+    [
+     "춘천",
+     "차로 약 110km, 대략 1시간 40분입니다. 기차는 ITX-청춘으로 남춘천역에 내려 3.8km를 버스나 택시로 갑니다."
+    ]
+   ],
+   "seat": "",
+   "ticket": {
+    "sell": "NOL 티켓",
+    "url": "https://nol.yanolja.com/ticket",
+    "rule": ""
+   },
+   "tips": [
+    "어느 도시에서 열리는지 꼭 다시 확인하세요. 두 경기장은 서로 다른 도시에 있습니다.",
+    "2026년에는 원정 팬 할인인 강원 원정패스가 있었습니다. 2027년에도 하는지 확인해 보세요.",
+    "여름 주말 영동고속도로는 휴가 차량으로 많이 막힙니다."
+   ],
+   "food": [
+    [
+     "동화가든 본점",
+     "짬뽕순두부",
+     "강릉 초당순두부길77번길 15"
+    ],
+    [
+     "강릉현대장칼국수 본점",
+     "장칼국수",
+     "강릉 임영로182번길 7-1"
+    ],
+    [
+     "남춘천 닭갈비",
+     "닭갈비, 막국수",
+     "춘천 충혼길5번길 4-3"
+    ]
+   ],
+   "src": [
+    [
+     "2026 예매처 안내(K League United)",
+     "http://www.kleagueunited.com/2026/01/buying-tickets-and-football-guide-in.html"
+    ],
+    [
+     "역에서 경기장까지 거리(Yahoo)",
+     "https://ca.sports.yahoo.com/news/far-every-k-league-stadium-000000093.html"
+    ],
+    [
+     "홈경기 나눠 열기(MTN)",
+     "https://news.mtn.co.kr/news-detail/2026092115380265495"
+    ],
+    [
+     "원정패스(뉴스1)",
+     "https://www.news1.kr/amp/local/kangwon/6247105"
+    ],
+    [
+     "구단별 맛집(서울메이트, 2023년)",
+     "https://maily.so/seoulmate/posts/w6ov8wj7rk5"
+    ],
+    [
+     "남춘천 닭갈비",
+     "https://polle.com/place/1TVBRB/%EB%82%A8%EC%B6%98%EC%B2%9C%20%EB%8B%AD%EA%B0%88%EB%B9%84"
+    ]
+   ]
+  },
+  {
+   "name": "전북 현대 모터스",
+   "alias": [
+    "전북",
+    "전북현대"
+   ],
+   "stadium": "전주월드컵경기장",
+   "addr": "전북 전주시 덕진구 기린대로 1055",
+   "km": 200,
+   "time": "2시간 30분",
+   "pick": "자가용 또는 고속버스",
+   "why": "전주역이 경기장에서 12km 떨어져 있어 기차가 크게 편하지 않습니다.",
+   "ways": [
+    [
+     "자가용",
+     "호남고속도로 전주 나들목에서 가깝습니다. 주차 공간은 수천 대 규모지만 경기 뒤에는 붐빕니다."
+    ],
+    [
+     "고속버스와 1994번",
+     "전주 고속버스터미널에서 1994번을 타면 갈아타지 않고 경기장까지 갑니다. 주말과 공휴일 홈경기 때 다니며, 한옥마을과 전북대도 지납니다(2026년 기준)."
+    ]
+   ],
+   "seat": "남서쪽 골대 뒤 S석, 2층까지",
+   "ticket": {
+    "sell": "티켓링크",
+    "url": "https://www.ticketlink.co.kr/",
+    "rule": ""
+   },
+   "tips": [
+    "1994번이 한옥마을을 지나므로 낮에 한옥마을을 들르고 저녁 경기를 보는 일정이 좋습니다.",
+    "1994번은 평일 경기에는 다니지 않을 수 있으니 미리 확인하세요."
+   ],
+   "food": [
+    [
+     "호성순대",
+     "피순대국밥",
+     "전주 덕진구 소리로 205"
+    ],
+    [
+     "고궁 전주본점",
+     "전주비빔밥",
+     "전주 덕진구 송천중앙로 33"
+    ]
+   ],
+   "src": [
+    [
+     "2026 예매처 안내(K League United)",
+     "http://www.kleagueunited.com/2026/01/buying-tickets-and-football-guide-in.html"
+    ],
+    [
+     "역에서 경기장까지 거리(Yahoo)",
+     "https://ca.sports.yahoo.com/news/far-every-k-league-stadium-000000093.html"
+    ],
+    [
+     "1994번 버스(브릿지경제)",
+     "https://viva100.com/article/20261221500006"
+    ],
+    [
+     "구단별 맛집(서울메이트, 2023년)",
+     "https://maily.so/seoulmate/posts/854b4bfd"
+    ]
+   ]
+  },
+  {
+   "name": "인천 유나이티드",
+   "alias": [
+    "인천"
+   ],
+   "stadium": "인천축구전용경기장",
+   "addr": "인천 중구 참외전로 246",
+   "km": 50,
+   "time": "1시간",
+   "pick": "지하철",
+   "why": "경기장이 역 바로 옆이고 주차가 넉넉하지 않습니다.",
+   "ways": [
+    [
+     "지하철",
+     "수원역에서 수인분당선을 타면 갈아타지 않고 숭의역까지 갑니다. 4번 출구에서 걸어서 10분입니다. 1호선 도원역은 경기장에서 275m입니다."
+    ],
+    [
+     "자가용",
+     "경기 날에는 근처 공영주차장을 미리 찾아 두세요."
+    ]
+   ],
+   "seat": "북쪽 골대 뒤(N1~N4), 지붕 없음",
+   "ticket": {
+    "sell": "NOL 티켓(원정석)",
+    "url": "https://nol.yanolja.com/ticket",
+    "rule": "홈 관중석은 인천 구단 홈페이지, 원정석은 NOL(인터파크)로 나뉘어 있었습니다"
+   },
+   "tips": [
+    "원정석에 지붕이 없으니 비 예보가 있으면 우비를 챙기세요.",
+    "북측 광장에 푸드트럭이 옵니다.",
+    "신포시장과 차이나타운이 가까워 함께 돌기 좋습니다."
+   ],
+   "food": [
+    [
+     "신포순대 본점",
+     "얼큰순대국, 순대전골",
+     "중구 제물량로166번길 33 (수요일 휴무)"
+    ],
+    [
+     "신포시장",
+     "닭강정 등 시장 먹거리",
+     "중구 신포동"
+    ]
+   ],
+   "src": [
+    [
+     "2026 예매처 안내(K League United)",
+     "http://www.kleagueunited.com/2026/01/buying-tickets-and-football-guide-in.html"
+    ],
+    [
+     "역에서 경기장까지 거리(Yahoo)",
+     "https://ca.sports.yahoo.com/news/far-every-k-league-stadium-000000093.html"
+    ],
+    [
+     "경기장 안내(K League United, 2023년)",
+     "http://www.kleagueunited.com/2023/06/groundhoppers-guide-to-incheon-football.html"
+    ],
+    [
+     "신포순대(인천진, 2025년)",
+     "https://incheonzine.com/3868"
+    ]
+   ]
+  },
+  {
+   "name": "제주 SK",
+   "alias": [
+    "제주",
+    "제주SK",
+    "제주유나이티드"
+   ],
+   "stadium": "제주월드컵경기장",
+   "addr": "제주 서귀포시 월드컵로 33",
+   "km": null,
+   "time": "",
+   "pick": "비행기",
+   "why": "섬이라 비행기가 기본입니다.",
+   "ways": [
+    [
+     "김포공항까지",
+     "신분당선 신논현역에서 9호선 급행으로 갈아탑니다. 광교에서 김포공항으로 바로 가는 시외버스도 있으니 시간표를 확인하세요."
+    ],
+    [
+     "공항에서 경기장",
+     "제주공항 5번 게이트 앞에서 600번 리무진을 타면 서귀포까지 약 1시간 30분입니다. 어른 5,000원이고 교통카드만 됩니다. 공항 첫차 06:30, 막차 22:20입니다(2026년 12월 기준)."
+    ]
+   ],
+   "seat": "",
+   "ticket": {
+    "sell": "티켓링크",
+    "url": "https://www.ticketlink.co.kr/",
+    "rule": ""
+   },
+   "tips": [
+    "표보다 비행기 값이 먼저 오릅니다. 경기 날짜가 정해지면 항공권부터 알아보세요.",
+    "바람과 안개로 결항될 수 있으니 당일 왕복보다 하룻밤 묵는 일정이 안전합니다.",
+    "저녁 경기 뒤에는 김포행 막차 비행기를 타기 어렵습니다."
+   ],
+   "food": [
+    [
+     "강실장회포차",
+     "회, 해산물",
+     "서귀포 경기장 근처"
+    ],
+    [
+     "짱아찌김밥",
+     "깻잎고기김밥",
+     "서귀포 경기장 근처"
+    ],
+    [
+     "두가시의부엌",
+     "갈치고사리조림",
+     "서귀포 경기장 근처"
+    ],
+    [
+     "우진해장국",
+     "고사리육개장",
+     "제주시 서사로 11"
+    ]
+   ],
+   "src": [
+    [
+     "2026 예매처 안내(K League United)",
+     "http://www.kleagueunited.com/2026/01/buying-tickets-and-football-guide-in.html"
+    ],
+    [
+     "600번 리무진(제주닷컴)",
+     "https://www.jeju.com/blog/flight-jeju-limousine-bus-600"
+    ],
+    [
+     "경기장 근처 식당(더쿠, 2023년)",
+     "https://theqoo.net/ksoccer/2733068710"
+    ],
+    [
+     "구단별 맛집(서울메이트, 2023년)",
+     "https://maily.so/seoulmate/posts/w6ov8wj7rk5"
+    ]
+   ]
+  },
+  {
+   "name": "FC안양",
+   "alias": [
+    "안양"
+   ],
+   "stadium": "안양종합운동장",
+   "addr": "경기 안양시 동안구 평촌대로 389",
+   "km": 20,
+   "time": "40분",
+   "pick": "자가용",
+   "why": "가장 가까운 원정 가운데 하나라 차로 다녀오기 편합니다.",
+   "ways": [
+    [
+     "자가용",
+     "경기장 주차장은 다른 체육 시설과 함께 써서 금방 찹니다. 일찍 가거나 범계역 근처에 세우세요."
+    ],
+    [
+     "대중교통",
+     "4호선 범계역에서 1.9km, 걸어서 약 30분이라 버스나 택시가 낫습니다."
+    ]
+   ],
+   "seat": "북동쪽 C6 구역",
+   "ticket": {
+    "sell": "티켓링크",
+    "url": "https://www.ticketlink.co.kr/",
+    "rule": ""
+   },
+   "tips": [
+    "원정석이 구석이라 시야가 좋지 않다는 평이 있습니다. 예매 화면에서 자리 위치를 꼭 보고 고르세요.",
+    "경기 뒤에는 범계역 2번 출구 먹자거리가 식당이 가장 많습니다."
+   ],
+   "food": [
+    [
+     "성원곱창",
+     "모둠구이, 곱창, 막창",
+     "동안구 관평로182번길 48"
+    ],
+    [
+     "범계역 먹자거리",
+     "고깃집, 술집 등",
+     "범계역 2번 출구"
+    ]
+   ],
+   "src": [
+    [
+     "2026 예매처 안내(K League United)",
+     "http://www.kleagueunited.com/2026/01/buying-tickets-and-football-guide-in.html"
+    ],
+    [
+     "역에서 경기장까지 거리(Yahoo)",
+     "https://ca.sports.yahoo.com/news/far-every-k-league-stadium-000000093.html"
+    ],
+    [
+     "경기장 안내(K League United, 2023년)",
+     "http://www.kleagueunited.com/2023/03/groundhoppers-guide-to-anyang-stadium.html"
+    ],
+    [
+     "성원곱창",
+     "https://polle.com/place/2xAcXo/%EC%84%B1%EC%9B%90%EA%B3%B1%EC%B0%BD"
+    ]
+   ]
+  },
+  {
+   "name": "포항 스틸러스",
+   "alias": [
+    "포항"
+   ],
+   "stadium": "포항스틸야드",
+   "addr": "경북 포항시 남구 동해안로6213번길 20",
+   "km": 330,
+   "time": "3시간 50분",
+   "pick": "고속열차와 택시",
+   "why": "차로는 왕복 여덟 시간 가까이 걸립니다.",
+   "ways": [
+    [
+     "고속열차",
+     "광명역이나 서울역에서 KTX로 포항역까지 갑니다. 경기장까지 12km이고 305번 버스는 한 시간 넘게 걸리니 택시가 편합니다."
+    ],
+    [
+     "자가용",
+     "당진영덕고속도로나 경부고속도로로 갑니다. 하룻밤 묵는 일정을 권합니다."
+    ]
+   ],
+   "seat": "남서쪽, 최대 여섯 구역",
+   "ticket": {
+    "sell": "티켓링크",
+    "url": "https://www.ticketlink.co.kr/",
+    "rule": "예전 안내로는 경기 4일 전 저녁 7시",
+    "days": [
+     4
+    ]
+   },
+   "tips": [
+    "경기 뒤 버스가 매우 붐빕니다. 택시를 미리 부르거나 조금 늦게 나오세요.",
+    "북측 광장에 푸드트럭이 옵니다.",
+    "관중석이 그라운드와 가까운 축구전용구장입니다."
+   ],
+   "food": [
+    [
+     "장기식당",
+     "소머리국밥",
+     "죽도시장3길 9-12"
+    ],
+    [
+     "환여횟집",
+     "물회",
+     "해안로 189-1"
+    ]
+   ],
+   "src": [
+    [
+     "2026 예매처 안내(K League United)",
+     "http://www.kleagueunited.com/2026/01/buying-tickets-and-football-guide-in.html"
+    ],
+    [
+     "역에서 경기장까지 거리(Yahoo)",
+     "https://ca.sports.yahoo.com/news/far-every-k-league-stadium-000000093.html"
+    ],
+    [
+     "구단별 맛집(서울메이트, 2023년)",
+     "https://maily.so/seoulmate/posts/w6ov8wj7rk5"
+    ],
+    [
+     "예매 시점 모음",
+     "https://sites.google.com/view/kleaguebooking"
+    ]
+   ]
+  },
+  {
+   "name": "부천FC 1995",
+   "alias": [
+    "부천",
+    "부천FC"
+   ],
+   "stadium": "부천종합운동장",
+   "addr": "경기 부천시 원미구 소사로 482",
+   "km": 40,
+   "time": "1시간",
+   "pick": "자가용 또는 지하철",
+   "why": "어느 쪽이든 한 시간 남짓입니다.",
+   "ways": [
+    [
+     "지하철",
+     "신분당선 논현역에서 7호선으로 갈아타 부천종합운동장역 2번 출구로 나옵니다. 역에서 약 160m입니다."
+    ],
+    [
+     "자가용",
+     "부천종합운동장역 3번 출구 쪽에 주차장이 있습니다."
+    ]
+   ],
+   "seat": "남쪽 골대 뒤",
+   "ticket": {
+    "sell": "NOL 티켓",
+    "url": "https://nol.yanolja.com/ticket",
+    "rule": ""
+   },
+   "tips": [
+    "경기장 안 매점이 넉넉하지 않다는 평이 있어(2023년) 음료를 미리 준비하면 좋습니다.",
+    "고속도로가 막히는 주말에는 지하철이 더 빠릅니다."
+   ],
+   "food": [
+    [
+     "복성원",
+     "잡채, 만두",
+     "부천종합운동장역에서 약 0.7km"
+    ],
+    [
+     "미운오리 장작구이",
+     "오리 장작구이",
+     "부천종합운동장역에서 약 0.5km"
+    ]
+   ],
+   "src": [
+    [
+     "2026 예매처 안내(K League United)",
+     "http://www.kleagueunited.com/2026/01/buying-tickets-and-football-guide-in.html"
+    ],
+    [
+     "역에서 경기장까지 거리(Yahoo)",
+     "https://ca.sports.yahoo.com/news/far-every-k-league-stadium-000000093.html"
+    ],
+    [
+     "역 근처 식당(오토리저브)",
+     "https://autoreserve.com/ko/kr/gyeonggi/bucheon-stadium-station"
+    ]
+   ]
+  },
+  {
+   "name": "광주FC",
+   "alias": [
+    "광주"
+   ],
+   "stadium": "광주축구전용구장",
+   "addr": "광주 서구 금화로 240 (월드컵경기장 옆)",
+   "km": 300,
+   "time": "3시간 30분",
+   "pick": "고속열차",
+   "why": "차로는 왕복 일곱 시간 안팎입니다.",
+   "ways": [
+    [
+     "고속열차",
+     "동탄역이나 광명역에서 광주송정역까지 간 뒤 지하철 1호선 쌍촌역에서 내립니다. 쌍촌역에서 2.8km라 버스나 택시로 갈아탑니다."
+    ],
+    [
+     "고속버스",
+     "광주 버스터미널에서 시내버스로 약 30분입니다."
+    ],
+    [
+     "자가용",
+     "옆 대형마트와 아울렛 손님과 주차장을 함께 써서 주말에는 붐빕니다."
+    ]
+   ],
+   "seat": "동쪽 관중석의 남쪽 끝(2023년 기준)",
+   "ticket": {
+    "sell": "티켓링크",
+    "url": "https://www.ticketlink.co.kr/",
+    "rule": ""
+   },
+   "tips": [
+    "예매가 열리는 시간에 맞춰 들어가세요.",
+    "2027년에는 어느 경기장을 쓰는지, 원정석 위치가 바뀌었는지 예매 화면에서 확인하세요."
+   ],
+   "food": [
+    [
+     "영명국밥",
+     "국밥",
+     "광산구 송정로8번길 5 (광주송정역 근처)"
+    ],
+    [
+     "영미오리탕",
+     "오리탕",
+     "북구 경양로 126"
+    ]
+   ],
+   "src": [
+    [
+     "2026 예매처 안내(K League United)",
+     "http://www.kleagueunited.com/2026/01/buying-tickets-and-football-guide-in.html"
+    ],
+    [
+     "역에서 경기장까지 거리(Yahoo)",
+     "https://ca.sports.yahoo.com/news/far-every-k-league-stadium-000000093.html"
+    ],
+    [
+     "구단별 맛집(서울메이트, 2023년)",
+     "https://maily.so/seoulmate/posts/854b4bfd"
+    ],
+    [
+     "수원발 KTX 일정(아시아투데이)",
+     "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005503"
+    ]
+   ],
+   "rail": true
+  },
+  {
+   "name": "수원FC",
+   "alias": [],
+   "stadium": "수원종합운동장",
+   "addr": "경기 수원시 장안구 경수대로 893",
+   "km": 6,
+   "time": "20분",
+   "pick": "택시나 버스",
+   "why": "같은 수원이라 거리가 6km 안팎입니다.",
+   "ways": [
+    [
+     "버스나 택시",
+     "경기 날 주차가 어려우니 택시나 시내버스가 편합니다. 1호선 화서역에서는 2.9km이고 16-2번, 19번, 37번 버스가 갑니다."
+    ],
+    [
+     "자가용",
+     "경기 날 주차 요금은 1,000원이었습니다(2023년). 옆 야구장 경기와 겹치면 자리가 거의 없습니다."
+    ]
+   ],
+   "seat": "남쪽 골대 뒤, 그늘 없음",
+   "ticket": {
+    "sell": "NOL 티켓",
+    "url": "https://nol.yanolja.com/ticket",
+    "rule": "선예매는 4장, 일반 예매는 10장까지. 취소는 경기 4시간 전까지"
+   },
+   "tips": [
+    "홈 응원 구역에 원정 유니폼을 입고 들어가면 퇴장당합니다. 반드시 원정석을 고르세요.",
+    "낮 경기는 그늘이 없으니 모자와 물을 챙기세요.",
+    "KT 위즈 홈경기와 겹치는 날인지 미리 확인하세요."
+   ],
+   "food": [
+    [
+     "마이미마",
+     "피자",
+     "행궁동 행리단길"
+    ],
+    [
+     "수원 갈비 골목",
+     "양념갈비, 왕갈비통닭",
+     "수원화성 근처"
+    ]
+   ],
+   "src": [
+    [
+     "2026 예매처 안내(K League United)",
+     "http://www.kleagueunited.com/2026/01/buying-tickets-and-football-guide-in.html"
+    ],
+    [
+     "역에서 경기장까지 거리(Yahoo)",
+     "https://ca.sports.yahoo.com/news/far-every-k-league-stadium-000000093.html"
+    ],
+    [
+     "경기장 안내(K League United, 2023년)",
+     "http://www.kleagueunited.com/2023/03/groundhoppers-guide-to-suwon-sports.html"
+    ]
+   ]
+  },
+  {
+   "name": "대구FC",
+   "alias": [
+    "대구"
+   ],
+   "stadium": "대구iM뱅크파크",
+   "addr": "대구 북구 고성로 191",
+   "km": 270,
+   "time": "3시간 10분",
+   "pick": "기차",
+   "why": "대구역에서 걸어갈 수 있는 거리입니다.",
+   "ways": [
+    [
+     "기차",
+     "수원역에서 대구역까지 가는 일반열차로 약 3시간이고, 역에서 걸어서 15분 안팎입니다. 고속열차는 동대구역에 서므로 한 정거장 더 갈아탑니다."
+    ],
+    [
+     "자가용",
+     "경기장 주차 공간이 매우 적습니다. 차로 가면 대구역 주변에 세우고 걸으세요."
+    ]
+   ],
+   "seat": "",
+   "ticket": {
+    "sell": "티켓링크",
+    "url": "https://www.ticketlink.co.kr/",
+    "rule": "일반 예매가 경기 7일 전에 열렸습니다(2025년, 주말 오후 2시, 평일 저녁 8시)",
+    "days": [
+     7
+    ]
+   },
+   "tips": [
+    "1만 2천 석 규모라 원정석이 금방 매진되는 편입니다. 예매 시작 시간을 꼭 지키세요.",
+    "원정석에 홈 유니폼을 입고 들어갈 수 없고, 반대도 마찬가지입니다.",
+    "경기 전후로 동성로를 들르기 좋습니다."
+   ],
+   "food": [
+    [
+     "단골식당",
+     "연탄 석쇠불고기",
+     "북구 칠성시장로7길 9-1"
+    ],
+    [
+     "수봉반점",
+     "중화비빔밥",
+     "북구 대현남로2길 60"
+    ],
+    [
+     "양곱화",
+     "양·대창구이",
+     "수성구 들안로 80"
+    ]
+   ],
+   "src": [
+    [
+     "역에서 경기장까지 거리(Yahoo)",
+     "https://ca.sports.yahoo.com/news/far-every-k-league-stadium-000000093.html"
+    ],
+    [
+     "경기장 안내(2025년 11월)",
+     "https://jiwonfund.kr/%EB%8C%80%EA%B5%ACim%EB%B1%85%ED%81%ACpark%EA%B2%BD%EA%B8%B0%EC%9E%A5/"
+    ],
+    [
+     "구단별 맛집(서울메이트, 2023년)",
+     "https://maily.so/seoulmate/posts/w6ov8wj7rk5"
+    ],
+    [
+     "수원역~대구역 시간표",
+     "https://braindetox.kr/train/suwon/daegu/"
+    ],
+    [
+     "단골식당",
+     "https://polle.com/place/2B9Axv/%EB%8B%A8%EA%B3%A8%EC%8B%9D%EB%8B%B9"
+    ],
+    [
+     "수원발 KTX 일정(아시아투데이)",
+     "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005503"
+    ]
+   ],
+   "rail": true
+  }
+ ]
+}
