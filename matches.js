@@ -35,11 +35,17 @@ const ratings = m => { const t = rate(m); if (!t) return '';
   return `<h3>선수 평점</h3><ol class="rl">${t.list.map(([k, v]) => `<li${k === top ? ' class="mom"' : ''}><b>${esc(k)}</b>${k === top ? '<small>최고 평점</small>' : ''}${badge(v)}</li>`).join('')}</ol>${n ? `<p class="note">평점: <a href="${link(u)}">${esc(n)}</a></p>` : ''}`; };
 const stats = m => (m.stats || []).map(([k, a, b]) => `<tr><td>${esc(a)}</td><th scope="row">${esc(k)}</th><td>${esc(b)}</td></tr>`).join('');
 
+// 하이라이트: 확인한 영상 주소가 있으면 바로 열고, 없으면 유튜브에서 그 경기를 찾는 주소를 만든다
+const clip = (u, h, a, r, old) => {
+  const yes = /^https:\/\/(www\.youtube\.com|youtu\.be)\//.test(u || ''), s = n => String(n).replace('수원 삼성', '수원').replace(/^FC\s*/, '').replace(/(FC|시티| 드래곤즈| 그리너스| 아이파크| 프런티어)$/, (x, _, i, w) => w === '수원FC' ? x : '').trim();
+  const url = yes ? u : `https://www.youtube.com/results?search_query=${encodeURIComponent(`하이라이트 하나은행 ${old ? 'K리그2 2026' : `K리그1 ${D.season}`} ${r}R ${s(h)} vs ${s(a)}`)}`;
+  return `<a class="hl${yes ? '' : ' q'}" href="${esc(url)}" target="_blank" rel="noopener" aria-label="${esc(h)} 대 ${esc(a)} ${yes ? '하이라이트 보기' : '하이라이트를 유튜브에서 찾기'}">${yes ? '하이라이트' : '영상 찾기'}</a>`; };
+
 // K리그1 전체: 다른 팀 결과는 league.results에서, 수원 경기는 matches에서 가져와 순위를 직접 계산한다
 const G = D.league || { teams: [], results: {} }, US = '수원 삼성';
 const team = n => { const s = String(n).replace(/^FC\s*/, ''); return G.teams.find(t => s === t || s.startsWith(t)) || n; };
-const ours = m => { const o = team(m.opp), s = [m.f, m.a]; return m.home ? [US, ...s, o, m.date, m.time] : [o, s[1], s[0], US, m.date, m.time]; };
-const games = r => [...(by.has(r) ? [ours(by.get(r))] : []), ...(G.results[r] || []).map(x => [team(x[0]), x[1], x[2], team(x[3]), x[4], x[5]]).filter(x => x[0] !== US && x[3] !== US)].sort((a, b) => `${a[4] || '9'} ${a[5] || ''}`.localeCompare(`${b[4] || '9'} ${b[5] || ''}`));
+const ours = m => { const o = team(m.opp), s = [m.f, m.a]; return m.home ? [US, ...s, o, m.date, m.time, m.hl] : [o, s[1], s[0], US, m.date, m.time, m.hl]; };
+const games = r => [...(by.has(r) ? [ours(by.get(r))] : []), ...(G.results[r] || []).map(x => [team(x[0]), x[1], x[2], team(x[3]), x[4], x[5], x[6]]).filter(x => x[0] !== US && x[3] !== US)].sort((a, b) => `${a[4] || '9'} ${a[5] || ''}`.localeCompare(`${b[4] || '9'} ${b[5] || ''}`));
 const fin = x => Number.isInteger(x[1]) && Number.isInteger(x[2]);
 const lastR = Array.from({ length: D.rounds }, (_, i) => i + 1).filter(r => games(r).some(fin)).at(-1) || 0;
 const standing = upto => {
@@ -61,7 +67,7 @@ const board = (r, sample) => {
   const L = sample ? D.example.league.results : games(r);
   let d0;
   $('mall').innerHTML = `${sample ? warn : ''}<h3>${sample ? '2026 K리그2 22라운드' : `K리그1 ${r}라운드`} 전체 결과</h3>${L.length ? `<ol class="gm">${L.map(x => { const d = x[4] || '', hd = d !== d0 ? `<li class="gd">${d ? esc(day(d)) : '날짜 미정'}</li>` : ''; d0 = d; const c = (n, f, a) => `<b class="${n === US ? 'me ' : ''}${fin(x) && f > a ? 'win' : ''}">${esc(n)}</b>`;
-    return `${hd}<li>${c(x[0], x[1], x[2])}<span>${fin(x) ? `${x[1]} : ${x[2]}` : esc(x[5] || '예정')}</span>${c(x[3], x[2], x[1])}</li>`; }).join('')}</ol>` : '<p>경기가 열리면 이 라운드의 일곱 경기 결과가 모두 나옵니다.</p>'}${cite(sample ? D.example.league.src : G.src)}`;
+    return `${hd}<li>${c(x[0], x[1], x[2])}<span>${fin(x) ? `${x[1]} : ${x[2]}` : esc(x[5] || '예정')}</span>${c(x[3], x[2], x[1])}${fin(x) ? clip(x[6], x[0], x[3], r, sample) : ''}</li>`; }).join('')}</ol>` : '<p>경기가 열리면 이 라운드의 일곱 경기 결과와 하이라이트 링크가 모두 나옵니다.</p>'}${L.some(fin) ? '<p class="note">빨간 단추는 확인한 하이라이트 영상, 테두리 단추는 유튜브에서 그 경기를 찾는 링크입니다.</p>' : ''}${cite(sample ? D.example.league.src : G.src)}`;
 };
 const table = (r, sample) => {
   const past = !sample && r < lastR, up = past ? r : lastR;
@@ -79,7 +85,7 @@ const view = (m, r, sample) => {
   const [h, a] = m ? sides(m) : [['수원 삼성'], ['상대 미정']];
   $('mview').innerHTML = `${sample ? '<p class="sample">2026년 8월 경기로 채운 예시입니다. 2027년 경기가 아닙니다.</p>' : ''}
   <div class="sb"><p>${[sample ? '2026 K리그2 22라운드' : `${r}라운드`, day(m?.date), m?.time, m?.venue, m?.crowd ? m.crowd.toLocaleString('ko-KR') + '명' : ''].filter(Boolean).map(esc).join(', ')}</p>
-   <div><b>${esc(h[0])}</b><span class="big">${ok ? `${h[1]} : ${a[1]}` : '- : -'}</span><b>${esc(a[0])}</b></div>
+   <div><b>${esc(h[0])}</b><span class="big">${ok ? `${h[1]} : ${a[1]}` : '- : -'}</span><b>${esc(a[0])}</b></div>${ok ? clip(m.hl, h[0], a[0], r, sample) : ''}
    ${ok ? '' : `<p>${m ? '아직 치르지 않은 경기입니다.' : '개막 전입니다. 상대와 날짜는 공식 일정이 나오면 채웁니다.'}</p>`}</div>
   <div class="mgrid"><div><h3>포메이션${ok && m.formation ? ` ${esc(m.formation)}` : ''}</h3>${pitch(ok ? m : null)}${ok && m.oppFormation ? `<p class="note">${esc(m.opp)}의 대형은 ${esc(m.oppFormation)}였습니다.</p>` : ''}${ok ? ratings(m) || (sample ? '' : '<p class="note">선수 평점은 평점을 매긴 기사나 기록 사이트가 확인되면 채웁니다.</p>') : ''}</div>
   <div><h3>그날의 전술</h3>${ok && t ? `<p class="lead">${esc(t.sum)}</p><ul class="dots">${(t.points || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul><dl class="gb">${t.good ? `<div><dt>잘된 점</dt><dd>${esc(t.good)}</dd></div>` : ''}${t.bad ? `<div><dt>아쉬운 점</dt><dd>${esc(t.bad)}</dd></div>` : ''}</dl>` : `<p>${ok ? '경기 분석 기사가 나오면 채웁니다.' : '경기가 끝나면 이 자리에 대형 변화, 압박 방식, 골이 나온 과정, 잘된 점과 아쉬운 점, 선수 평점을 정리합니다.'}</p>`}
