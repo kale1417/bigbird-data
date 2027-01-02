@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2027-01-02",
  "from": "광교중앙역",
  "rail": "수원역에서 출발하는 새 KTX 노선이 2027년 상반기 개통을 목표로 하고 있습니다. 열리면 부산·광주 방면 기차가 늘어날 예정입니다.",
  "teams": [
@@ -21,10 +21,10 @@
     ],
     [
      "자가용",
-     "경기장 주차장 대신 평화의공원이나 난지천공원 주차장을 노리는 편이 낫습니다."
+     "경기장 주차장 대신 난지천공원 주차장을 노리는 편이 낫습니다."
     ]
    ],
-   "seat": "남쪽 골대 뒤(S석)",
+   "seat": "남쪽 골대 뒤 S석 전체",
    "ticket": {
     "sell": "티켓링크",
     "url": "https://www.ticketlink.co.kr/",
@@ -73,7 +73,24 @@
     [
      "망원시장 맛집(2026년 9월)",
      "https://maily.so/soojongchul/posts/l1zqyldnr5x"
+    ],
+    [
+     "2026년 7월 구단별 중립석 현황(풋볼리스트)",
+     "https://www.footballist.co.kr/news/articleView.html?idxno=211831"
+    ],
+    [
+     "서울월드컵경기장 주차 안내(서울시설공단)",
+     "https://www.sisul.or.kr/open_content/worldcup/guidance/park.jsp?location_div=park2"
+    ],
+    [
+     "서울의 원정석 전체 개방(서울메이트)",
+     "https://maily.so/seoulmate/posts/8mo567mnr9p"
     ]
+   ],
+   "neutral": "2026년에는 중립석 없이 한쪽 골대 뒤 전체를 원정석으로 열었습니다. 남쪽 S석을 고르면 됩니다.",
+   "park": [
+    "경기장 옆 난지천공원 주차장(686면)은 행사가 있는 날 4시간 5,000원입니다. 평소 요금은 10분에 300원입니다.",
+    "경기장 안은 서쪽 528면, 동쪽 홈플러스 쪽 767면입니다. 경기 날은 들어가는 데 오래 걸리고 만차가 될 수 있습니다."
    ]
   },
   {
@@ -145,9 +162,30 @@
     [
      "수원발 KTX 일정(아시아투데이)",
      "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005503"
+    ],
+    [
+     "2026년 7월 구단별 중립석 현황(풋볼리스트)",
+     "https://www.footballist.co.kr/news/articleView.html?idxno=211831"
+    ],
+    [
+     "무료 도매시장 주차장(대전일보)",
+     "https://www.daejonilbo.com/news/articleView.html?idxno=2221875"
+    ],
+    [
+     "주차요금 변경(파이낸셜뉴스)",
+     "https://www.fnnews.com/news/202509260925294430"
+    ],
+    [
+     "경기 날 요금(대전월드컵경기장)",
+     "https://pf.kakao.com/_NkUIK/106297060"
     ]
    ],
-   "rail": true
+   "rail": true,
+   "neutral": "2026년 7월부터 중립석을 운영했습니다. 구역 위치는 확인하지 못했으니 예매 화면에서 중립석 표시를 찾으세요.",
+   "park": [
+    "길 건너 노은농수산물도매시장 주차장이 무료입니다(2025년 8월 기사). 2027년에도 무료인지 확인하세요.",
+    "경기장 주차장은 2시간까지 무료이고 그 뒤로는 15분에 600원입니다. 경기 날에는 하루 5,000원 상한이 적용되지 않아 오래 세우면 비쌉니다."
+   ]
   },
   {
    "name": "울산 HD",
@@ -211,7 +249,24 @@
     [
      "예매 시점 모음",
      "https://sites.google.com/view/kleaguebooking"
+    ],
+    [
+     "2026년 7월 구단별 중립석 현황(풋볼리스트)",
+     "https://www.footballist.co.kr/news/articleView.html?idxno=211831"
+    ],
+    [
+     "문수축구경기장 주차장(울산시설공단)",
+     "https://www.uic.or.kr/munsu/football/football03.do"
+    ],
+    [
+     "경기 날 주차 상황(울산매일)",
+     "https://www.iusm.co.kr/news/articleView.html?idxno=1049477"
     ]
+   ],
+   "neutral": "2026년 7월부터 중립석을 운영했습니다. 구역 위치는 확인하지 못했으니 예매 화면에서 중립석 표시를 찾으세요.",
+   "park": [
+    "가장 넓은 곳은 문수실내수영장 주차장(775면)입니다. 그다음은 테니스장이 있는 전망대 쪽(388면), 야구장(257면)입니다.",
+    "관중이 2만 명을 넘으면 수영장과 야구장도 꽉 찹니다. 그런 날은 일찍 도착하세요."
    ]
   },
   {
@@ -287,7 +342,21 @@
     [
      "남춘천 닭갈비",
      "https://polle.com/place/1TVBRB/%EB%82%A8%EC%B6%98%EC%B2%9C%20%EB%8B%AD%EA%B0%88%EB%B9%84"
+    ],
+    [
+     "2026년 7월 구단별 중립석 현황(풋볼리스트)",
+     "https://www.footballist.co.kr/news/articleView.html?idxno=211831"
+    ],
+    [
+     "춘천송암스포츠타운(나무위키)",
+     "https://namu.wiki/w/%EC%B6%98%EC%B2%9C%EC%86%A1%EC%95%94%EC%8A%A4%ED%8F%AC%EC%B8%A0%ED%83%80%EC%9A%B4"
     ]
+   ],
+   "neutral": "2026년 7월 기준으로 중립석을 운영하는지 발표하지 않았고, 그 뒤 공지도 찾지 못했습니다. 예매 화면에서 확인하세요.",
+   "park": [
+    "춘천 경기: 주차장이 700대 이상이지만 모자라서, 늦으면 빙상장 근처까지 밀려납니다. 들어가는 길이 좁으니 일찍 가세요.",
+    "춘천 경기 날에는 남춘천역과 춘천역에서 셔틀버스가 다닙니다. 차를 역 근처에 두는 방법도 있습니다.",
+    "강릉은 확인된 꿀팁을 찾지 못했습니다."
    ]
   },
   {
@@ -350,7 +419,20 @@
     [
      "구단별 맛집(서울메이트, 2023년)",
      "https://maily.so/seoulmate/posts/854b4bfd"
+    ],
+    [
+     "2026년 7월 구단별 중립석 현황(풋볼리스트)",
+     "https://www.footballist.co.kr/news/articleView.html?idxno=211831"
+    ],
+    [
+     "전주월드컵경기장 주차난(경향신문)",
+     "https://www.khan.co.kr/article/202606021449001/"
     ]
+   ],
+   "neutral": "2026년 7월부터 중립석을 운영했습니다. 구역 위치는 확인하지 못했으니 예매 화면에서 중립석 표시를 찾으세요.",
+   "park": [
+    "관람객이 쓸 수 있는 자리는 2,213면으로, 평균 관중의 약 12%만 차를 댈 수 있습니다. 경기 시작 직전에 가면 자리가 없다고 보세요.",
+    "2027년에는 바로 옆에 야구장 등이 차례로 문을 열 예정이라 더 붐빌 수 있습니다. 차를 시내에 두고 1994번 버스로 들어가는 방법을 권합니다."
    ]
   },
   {
@@ -413,7 +495,21 @@
     [
      "신포순대(인천진, 2025년)",
      "https://incheonzine.com/3868"
+    ],
+    [
+     "2026년 7월 구단별 중립석 현황(풋볼리스트)",
+     "https://www.footballist.co.kr/news/articleView.html?idxno=211831"
+    ],
+    [
+     "경기 날 주차 안내(인천 구단, 2026년 9월)",
+     "https://www.incheonutd.com/fanzone/feeds_view.php?idx=5201&tgbn=feeds_notice"
     ]
+   ],
+   "neutral": "2026년 7월 기준으로 중립석을 운영하는지 발표하지 않았고, 그 뒤 공지도 찾지 못했습니다. 예매 화면에서 확인하세요.",
+   "park": [
+    "일반 관람객은 지하 2층 P2에 세웁니다. 지하 1층 P1은 관계자 전용이라 들어갈 수 없습니다.",
+    "지하 3층 P3는 경기 4시간 전에 열고, 끝난 뒤 1시간이 지나면 닫습니다. 경기 뒤 밥을 먹을 계획이면 차를 먼저 빼세요.",
+    "광성중·고등학교 임시주차장은 여는 날과 안 여는 날이 있습니다. 경기 며칠 전 구단 홈페이지의 ‘홈 경기 행사 안내’에서 확인하세요."
    ]
   },
   {
@@ -488,7 +584,23 @@
     [
      "구단별 맛집(서울메이트, 2023년)",
      "https://maily.so/seoulmate/posts/w6ov8wj7rk5"
+    ],
+    [
+     "2026년 7월 구단별 중립석 현황(풋볼리스트)",
+     "https://www.footballist.co.kr/news/articleView.html?idxno=211831"
+    ],
+    [
+     "올팬존 확대(머니투데이)",
+     "https://www.mt.co.kr/sports/2026/01/15/2026011516432592274"
+    ],
+    [
+     "경기장 주차장 정보",
+     "https://filerun.co.kr/place/place-aeb0b47641bc47c122711f2e/"
     ]
+   ],
+   "neutral": "‘올팬존’이라는 이름으로 2025년에 K리그에서 가장 먼저 만들었고 2026년에 더 넓혔습니다. 자리 번호가 있는 지정석입니다. 구역 위치는 확인하지 못했으니 예매 화면에서 중립석 표시를 찾으세요.",
+   "park": [
+    "경기장 공영주차장이 723면이고 하루 내내 무료입니다(2026년 4월 기준). 렌터카로 가기 좋습니다."
    ]
   },
   {
@@ -550,7 +662,23 @@
     [
      "성원곱창",
      "https://polle.com/place/2xAcXo/%EC%84%B1%EC%9B%90%EA%B3%B1%EC%B0%BD"
+    ],
+    [
+     "2026년 7월 구단별 중립석 현황(풋볼리스트)",
+     "https://www.footballist.co.kr/news/articleView.html?idxno=211831"
+    ],
+    [
+     "안양 중립석 현장(포포투)",
+     "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=94411"
+    ],
+    [
+     "안양종합운동장 주차",
+     "https://www.zoomansa.com/parking-info/8218"
     ]
+   ],
+   "neutral": "2026년 7월부터 중립석을 운영했습니다. 경기장 북쪽 약 600석이고, 중립석 전용 문으로만 들어갑니다. 수원 유니폼을 입어도 됩니다.",
+   "park": [
+    "프로경기 관람객에게 5시간을 무료로 해 준다는 안내가 있었습니다. 표를 보여 줘야 하니 종이 표나 예매 화면을 챙기세요. 오래된 글이라 바뀌었을 수 있습니다."
    ]
   },
   {
@@ -616,7 +744,15 @@
     [
      "예매 시점 모음",
      "https://sites.google.com/view/kleaguebooking"
+    ],
+    [
+     "2026년 7월 구단별 중립석 현황(풋볼리스트)",
+     "https://www.footballist.co.kr/news/articleView.html?idxno=211831"
     ]
+   ],
+   "neutral": "2026년 7월 기준으로 중립석을 운영하는지 발표하지 않았고, 그 뒤 공지도 찾지 못했습니다. 예매 화면에서 확인하세요.",
+   "park": [
+    "믿을 만한 주차 안내를 찾지 못했습니다. 경기 전에 구단 공지를 확인하세요."
    ]
   },
   {
@@ -675,7 +811,20 @@
     [
      "역 근처 식당(오토리저브)",
      "https://autoreserve.com/ko/kr/gyeonggi/bucheon-stadium-station"
+    ],
+    [
+     "2026년 7월 구단별 중립석 현황(풋볼리스트)",
+     "https://www.footballist.co.kr/news/articleView.html?idxno=211831"
+    ],
+    [
+     "부천종합운동장 주차(부천도시공사)",
+     "https://www.best.or.kr/fmcs/304"
     ]
+   ],
+   "neutral": "2026년 7월부터 중립석을 운영했습니다. 구역 위치는 확인하지 못했으니 예매 화면에서 중립석 표시를 찾으세요.",
+   "park": [
+    "운동장 밑 주차장이 270면, 딸린 주차장까지 더하면 1,154면으로 넉넉한 편입니다.",
+    "첫 30분 400원, 그 뒤 10분에 200원이고 하루 최대 6,000원입니다. 오래 세워도 부담이 적습니다."
    ]
   },
   {
@@ -741,9 +890,21 @@
     [
      "수원발 KTX 일정(아시아투데이)",
      "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005503"
+    ],
+    [
+     "2026년 7월 구단별 중립석 현황(풋볼리스트)",
+     "https://www.footballist.co.kr/news/articleView.html?idxno=211831"
+    ],
+    [
+     "오시는 길(광주 구단)",
+     "https://www.gwangjufc.com/ticket/waytocome.php"
     ]
    ],
-   "rail": true
+   "rail": true,
+   "neutral": "2026년에는 중립석 없이 한쪽 골대 뒤 전체를 원정석으로 열었습니다. 아래 원정석 위치는 그 전 자료라 예매 화면을 확인하세요.",
+   "park": [
+    "경기장 주차장이 차면 바로 옆 롯데마트 월드컵점 주차장도 쓸 수 있다고 구단이 안내합니다."
+   ]
   },
   {
    "name": "수원FC",
@@ -761,7 +922,7 @@
     ],
     [
      "자가용",
-     "경기 날 주차 요금은 1,000원이었습니다(2023년). 옆 야구장 경기와 겹치면 자리가 거의 없습니다."
+     "미리 예약한 차만 들어갈 수 있습니다. 옆 야구장 경기와 겹치면 더 붐빕니다."
     ]
    ],
    "seat": "남쪽 골대 뒤, 그늘 없음",
@@ -799,7 +960,24 @@
     [
      "경기장 안내(K League United, 2023년)",
      "http://www.kleagueunited.com/2023/03/groundhoppers-guide-to-suwon-sports.html"
+    ],
+    [
+     "2026년 7월 구단별 중립석 현황(풋볼리스트)",
+     "https://www.footballist.co.kr/news/articleView.html?idxno=211831"
+    ],
+    [
+     "수원종합운동장 주차 예약(수원도시공사)",
+     "https://www.suwonudc.co.kr/suwonsc"
+    ],
+    [
+     "대체 주차장",
+     "https://avlab.co.kr/suwon-kt-wiz-park-parking-fee-guide/"
     ]
+   ],
+   "neutral": "2026년 7월 기준으로 중립석을 운영하는지 발표하지 않았고, 그 뒤 공지도 찾지 못했습니다. 예매 화면에서 확인하세요.",
+   "park": [
+    "야구 시즌에는 미리 예약한 차만 들어갈 수 있습니다. 수원FC 홈경기는 5일 전 오후 2시부터 예약을 받으니 이것부터 하세요.",
+    "예약을 놓쳤으면 만석공원 공영주차장에 세우고 걸어가는 방법이 있습니다."
    ]
   },
   {
@@ -823,7 +1001,7 @@
      "경기장 주차 공간이 매우 적습니다. 차로 가면 대구역 주변에 세우고 걸으세요."
     ]
    ],
-   "seat": "",
+   "seat": "북쪽 골대 뒤 N석의 일부, 624석(2026년 기준)",
    "ticket": {
     "sell": "티켓링크",
     "url": "https://www.ticketlink.co.kr/",
@@ -878,9 +1056,25 @@
     [
      "수원발 KTX 일정(아시아투데이)",
      "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005503"
+    ],
+    [
+     "2026년 7월 구단별 중립석 현황(풋볼리스트)",
+     "https://www.footballist.co.kr/news/articleView.html?idxno=211831"
+    ],
+    [
+     "대구 중립응원석(매일신문)",
+     "https://www.imaeil.com/page/view/2026110311444237386"
+    ],
+    [
+     "대구 원정석 624석(대구신문)",
+     "https://www.idaegu.co.kr/news/articleView.html?idxno=552196"
     ]
    ],
-   "rail": true
+   "rail": true,
+   "neutral": "2026년 7월부터 중립석을 운영했습니다. 북쪽 N석에서 원정석 바로 옆, 출입구 오른쪽입니다. 원정석이 매진됐을 때 노려 볼 만합니다.",
+   "park": [
+    "확인된 꿀팁을 찾지 못했습니다. 경기장 주차 공간이 매우 적으니 기차를 먼저 생각하세요."
+   ]
   }
  ]
 }

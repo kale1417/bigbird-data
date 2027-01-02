@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>수원삼성 팬 페이지</title>
+<meta name="claude:search" content="수원 삼성 블루윙즈 팬을 위한 3D 팬 페이지. 돌려 볼 수 있는 빅버드 경기장, 이정효 감독과 아스널·브라이튼의 전술을 움직임으로 비교하는 전술판, 뒤집어 보는 선수 카드와 인스타그램, 이적 소식과 루머, 2026 시즌 기록, 우승 역사, 응원곡 BGM, 직관 정보를 모았다. 청백적 세 색을 쓴 K리그 팬 허브.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="app-only.css">
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="hc"><path d="M32 57C10 40 3 30 3 19 3 10 10 4 18 4c6 0 11 3 14 8 3-5 8-8 14-8 8 0 15 6 15 15 0 11-7 21-29 38z"/></clipPath>
+<symbol id="heart" viewBox="0 0 64 60"><g clip-path="url(#hc)"><path fill="#1450e0" d="M0 0h22v60H0z"/><path fill="#fff" d="M22 0h20v60H22z"/><path fill="#e3152f" d="M42 0h22v60H42z"/></g></symbol></defs></svg>
+
+<a class="mbar" id="mbar" href="#matches"><b>2027 시즌</b></a>
+<nav id="nav" aria-label="메뉴"><a href="#home" data-p="home">홈</a><a href="#matches" data-p="match">경기</a><a href="#news" data-p="news">이적·루머</a><a href="#tactics" data-p="tactics">전술</a><a href="#squad" data-p="squad">선수단</a><a href="#songs" data-p="cheer">응원·직관</a><a href="#store" data-p="store">스토어</a><a href="#history" data-p="history">역사</a><a href="#channels" data-p="channels">채널</a></nav>
+<div class="sub" id="sub" hidden></div>
+<header class="hero" id="home" data-p="home">
+  <div id="stadium">
+    <span class="tag3" data-at="-7,3.4,0">N석 프렌테 트리콜로</span>
+    <span class="tag3" data-at="2,6.2,6.4">본부석 (W석)</span>
+    <span class="tag3" data-at="0,5.6,-6.6">E석</span>
+  </div>
+  <div class="intro">
+    <svg class="heart" role="img" aria-label="청백적 하트"><use href="#heart"/></svg>
+    <h1>다시, K리그1의 빅버드</h1>
+    <p>수원 삼성은 이정효 감독의 첫 시즌에 K리그2를 우승하고 3년 만에 1부로 돌아왔습니다.</p>
+    <dl class="nums" id="nums"></dl>
+  </div>
+  <div class="views" id="views" role="group" aria-label="경기장 시점">
+    <button data-v="air" aria-pressed="true">하늘에서</button><button data-v="north" aria-pressed="false">N석에서</button><button data-v="pitch" aria-pressed="false">그라운드</button><button data-v="roof" aria-pressed="false">날개 지붕</button>
+  </div>
+</header>
+<main>
+<section class="band pale" id="start" data-p="home"><div>
+  <div class="tiles"><a href="#matches"><b>경기</b>결과, 순위표, 원정 가이드</a><a href="#news"><b>이적·루머</b>공식, 보도, 루머</a><a href="#tactics"><b>전술</b>움직이는 전술판</a><a href="#squad"><b>선수단</b>프로필, 매탄고 출신</a><a href="#songs"><b>응원·직관</b>응원곡과 가사, 경기장</a><a href="#store"><b>스토어</b>새 상품, 사이즈별 재고</a><a href="#history"><b>역사</b>우승컵 25개</a><a href="#channels"><b>채널</b>구단, 팬 사이트, SNS</a></div>
+  <div class="top"><h2>새 소식</h2><a class="go" href="#news">모두 보기</a></div>
+  <div class="news" id="hn"></div>
+</div></section>
+
+<section class="band pale" id="matches" data-p="match" data-s="경기 기록"><div>
+  <div class="top"><h2>2027 시즌 경기 기록</h2><p id="msum" class="note"></p></div>
+  <div class="mr" id="mr" role="group" aria-label="라운드 고르기"></div>
+  <button class="mex" id="mex" aria-pressed="false" hidden>예시로 미리 보기</button>
+  <div class="chips" id="mt" role="group" aria-label="보기 고르기"><button data-t="mview" aria-pressed="true">수원 경기</button><button data-t="mall" aria-pressed="false">라운드 전체 결과</button><button data-t="mtab" aria-pressed="false">순위표</button></div>
+  <div id="mview" aria-live="polite"></div><div id="mall" aria-live="polite" hidden></div><div id="mtab" aria-live="polite" hidden></div>
+</div></section>
+
+<section class="band" id="rivals" data-p="match" data-s="예상 라인업"><div>
+  <div class="top"><h2>K리그1 예상 라인업</h2><p class="note">Claude의 예상, 공식 명단 아님</p></div>
+  <div class="chips" id="xc" role="group" aria-label="팀 고르기"></div>
+  <div id="xi11" aria-live="polite"><p>라인업을 불러오는 중입니다.</p></div>
+  <p class="note">공식은 구단 발표, 보도는 언론 단계, 루머는 팬 사이트 글이 근거인 새 선수입니다. 이적설은 지금 팀에 있지만 나갈 수 있다는 말이 나온 선수입니다. NEW는 새 등번호를 아직 모르는 선수입니다.</p>
+</div></section>
+
+<section class="band blue" id="forecast" data-p="match" data-s="예상 순위"><div>
+  <div class="top"><h2>2027 K리그1 예상 순위</h2><p class="note">Claude의 예상</p></div>
+  <p class="lead">예상 라인업과 감독을 보고 선발, 후보, 감독과 조직력을 10점씩 매겨 더한 순서입니다. 팀을 누르면 그 팀의 라인업이 나옵니다.</p>
+  <ol class="fc" id="fc"><li>순위를 불러오는 중입니다.</li></ol>
+  <p class="note" id="fn"></p>
+</div></section>
+
+<section class="band pale" id="awayguide" data-p="match" data-s="원정 가이드"><div>
+  <div class="top"><h2>원정 가이드</h2><p id="as" class="note"></p></div>
+  <div class="chips" id="ac" role="group" aria-label="원정 상대 고르기"></div>
+  <div id="aw" aria-live="polite"><p>원정 자료를 불러오는 중입니다.</p></div>
+</div></section>
+
+<section class="band" id="next" data-p="match" data-s="2027 더비"><div>
+  <h2>2027, 더비가 돌아온다</h2>
+  <p class="lead">14개 팀이 세 번씩 만나 39경기를 치릅니다. 그중 12경기가 라이벌전입니다. 공식 개막일은 아직 나오지 않았습니다.</p>
+  <div class="derby">
+    <article><b>FC서울</b><h3>슈퍼매치</h3><p>가장 뜨거운 라이벌. 2012년 4월 1일 빅버드의 2-0 승리에는 45,192명이 모였습니다.</p></article>
+    <article><b>수원FC</b><h3>수원 더비</h3><p>올해 K리그2에서는 1-3 패배와 2-2 무승부. 1부에서 갚을 차례입니다.</p></article>
+    <article><b>FC안양</b><h3>지지대 더비</h3><p>수원과 안양 사이 지지대 고개에서 온 이름입니다.</p></article>
+    <article><b>인천</b><h3>수인 더비</h3><p>수원과 인천을 잇는 수인선의 이름을 딴 맞대결입니다.</p></article>
+  </div>
+  <p><b>그 밖의 상대</b> 대전, 울산, 강원, 전북, 제주, 포항, 부천, 광주, 대구</p>
+</div></section>
+
+<section class="band blue" id="season" data-p="match" data-s="2026 시즌"><div>
+  <h2>2026, 우승까지 32경기</h2>
+  <div class="skyline scroll"><div id="bars" role="group" aria-label="32경기 득점과 실점"></div></div>
+  <p id="pick" aria-live="polite"></p>
+  <p class="note">위 흰 기둥은 득점, 아래 빨간 기둥은 실점입니다. 기둥을 누르면 그 경기가 나옵니다.</p>
+  <div class="feats" id="feats"></div>
+</div></section>
+
+<section class="band" id="news" data-p="news"><div>
+  <div class="top"><h2>이적 소식과 루머</h2><p id="upd" class="note"></p></div>
+  <div class="chips" id="ng" role="group" aria-label="소식 종류"></div>
+  <div class="news few" id="nl"></div><button class="more" id="nm">소식 더 보기</button>
+  <p class="note">공식은 구단 발표나 발표를 다룬 기사, 보도는 언론 단계, 루머는 팬 사이트 글입니다. 루머는 사실로 확인되지 않았습니다.</p>
+</div></section>
+
+<section class="band blue" id="tactics" data-p="tactics" data-s="전술판"><div>
+  <h2>이정효 축구를 움직여 보기</h2>
+  <p class="lead">이정효 감독은 광주 시절 인터뷰에서 전술 교육 영상으로 맨체스터 시티, 아스널, 브라이튼을 가장 많이 참고한다고 했습니다. 수원은 수원FC와 두 번째로 만났을 때의 선발 열한 명, 아스널은 감독이 직접 관전한 맨유전 선발 명단으로 그렸습니다.</p>
+  <div class="chips" id="tt" role="group" aria-label="팀 고르기"></div>
+  <p class="base" id="tb"></p>
+  <div class="chips" id="tp" role="group" aria-label="장면 고르기"></div>
+  <div class="tac">
+    <div class="board"><div class="stage" id="stage"><div class="pitch" id="pitch">
+      <svg viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true"><g id="lines" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width=".6"><path d="M3 3h94v134H3zM3 70h94M22 3v22h56V3M36 3v8h28V3M22 137v-22h56v22M36 137v-8h28v8"/><ellipse cx="50" cy="70" rx="13" ry="13"/></g><g id="arrows"></g></svg>
+      <div id="toks"></div>
+    </div></div>
+    <p class="zoom" id="zoom" hidden>상대 진영만 확대한 장면입니다.</p>
+    <p class="cap" id="cap" aria-live="polite"></p>
+    <div class="ctl"><button id="prev">이전</button><button id="nextb">다음 단계</button><button id="play">자동 재생</button></div>
+    <p class="key"><span class="kp">패스</span><span class="kr">선수 움직임</span><span class="kz">빈 공간</span></p></div>
+    <div class="talk">
+      <h3 id="tn"></h3><p id="td"></p>
+      <ol class="steps" id="ts"></ol>
+    </div>
+  </div>
+  <div class="two deep">
+    <div><h3>이 장면에서 볼 점</h3><ul class="dots" id="tl"></ul></div>
+    <div><h3>약점과 상대의 대처</h3><ul class="dots" id="wk"></ul></div>
+  </div>
+  <h3 id="rot"></h3><ol class="ro" id="ro"></ol>
+  <p class="note" id="tc"></p>
+</div></section>
+
+<section class="band red" id="compare" data-p="tactics" data-s="세 팀 비교"><div>
+  <h2>세 팀이 닮은 점, 다른 점</h2>
+  <div class="cmp" id="cmp"></div>
+  <p class="note">수원과 두 팀을 잇는 설명은 공개된 분석을 나란히 놓고 정리한 해석입니다. 감독이 직접 “이 장면은 아스널에서 가져왔다”고 말한 것은 아닙니다.</p>
+</div></section>
+
+<section class="band pale" id="videos" data-p="tactics" data-s="관전 포인트"><div>
+  <h3>빅버드에서 직접 확인할 다섯 가지</h3>
+  <ol class="look5"><li>상대 골키퍼가 공을 잡을 때 우리 공격수가 몇 명이나 한 줄로 서는지</li><li>상대가 측면으로 패스하는 순간 누가 먼저 뛰는지</li><li>우리가 공을 잡으면 어느 쪽 풀백이 올라가고 누가 뒤에 남는지</li><li>정호연이 받기 전에 고개를 돌려 어디를 보는지</li><li>공을 잃은 뒤 5초 안에 몇 명이 공 쪽으로 가는지</li></ol>
+  <p class="note">전체 모양은 위쪽 자리에서 가장 잘 보입니다.</p>
+</div></section>
+
+<section class="band pale" id="squad" data-p="squad" data-s="선수"><div>
+  <div class="top"><h2>선수단</h2><p class="note">카드를 누르면 프로필이 나옵니다. 흰 테두리에 매탄고 표시가 있는 선수가 매탄고 출신입니다. 겨울 이적이 진행 중이라 명단은 바뀔 수 있습니다.</p></div>
+  <dl class="sum" id="sum"></dl>
+  <div class="chips" id="sf" role="group" aria-label="포지션 고르기"></div>
+  <div class="chips sort" id="so" role="group" aria-label="정렬"></div>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band" id="coach" data-p="squad" data-s="감독 이정효"><div class="two">
+  <div><h2>감독 이정효</h2>
+    <blockquote>“아직 갈 길이 멀다. 나머지는 앞으로 함께 채워나가기 위해서 노력할 것”</blockquote>
+    <p>우승 뒤 팀 완성도를 묻자 이정효 감독은 52%라고 답했습니다. 처음 왔을 때가 51%였다고 합니다. 2027시즌은 리그 꼴찌에서 시작한다는 마음으로 준비하겠다고 했고, 슈퍼매치는 “무조건 이긴다고 할 수는 없다”면서도 재미없는 경기는 하지 않겠다고 약속했습니다.</p>
+    <div class="pct" role="img" aria-label="완성도 52퍼센트, 남은 48퍼센트"><i>52% 완성</i><b>남은 48%</b></div>
+  </div>
+  <div><h3>유럽 축구와 이정효</h3><ol class="line">
+    <li><b>2023년 4월</b>아르테타(아스널), 과르디올라(맨시티), 나겔스만을 참고한다고 인터뷰. 수비적인 팀보다 공격적인 팀을 연구한다고 했습니다.</li>
+    <li><b>광주 감독 시절</b>전술 영상으로 맨시티, 아스널, 브라이튼을 가장 많이 쓴다고 밝힘.</li>
+    <li><b>2025년 12월</b>수원 삼성 감독 부임.</li>
+    <li><b>2026년 11월</b>K리그2 우승과 승격. 광주에 이어 두 번째입니다.</li>
+    <li><b>2026년 12월 21일</b>런던 에미레이츠 스타디움에서 아스널이 맨유를 3-2로 이긴 경기를 관전. 중계 화면에 잡혔고, 아스널 모자를 썼다는 기사 제목까지 나왔습니다.</li>
+  </ol></div>
+</div></section>
+
+<section class="band pale" id="store" data-p="store"><div>
+  <div class="top"><h2>블루윙즈 스토어</h2><p class="note" id="stu"></p></div>
+  <p class="note">하루 한 번 확인합니다. 스토어가 남은 수량을 공개하지 않아 살 수 있는지만 나오고, 지금은 달라졌을 수 있습니다. 상품을 누르면 스토어에서 바로 확인할 수 있습니다.</p>
+  <p><a class="solid shop" href="https://store.bluewings.kr/">공식 스토어 바로가기</a></p>
+  <div class="two"><div><h3>새 상품</h3><div id="stn"></div></div><div><h3>판매 예정</h3><div id="sts"></div></div></div>
+  <h3 class="sth">상품 찾기</h3>
+  <div class="chips" id="stg" role="group" aria-label="상품 종류"></div>
+  <p class="stf"><label>내 사이즈 <select id="stz"></select></label><label><input type="checkbox" id="sto"> 품절 빼기</label><span id="stc" aria-live="polite"></span></p>
+  <div id="stl">상품을 불러오는 중입니다.</div>
+</div></section>
+
+<section class="band blue" id="history" data-p="history"><div>
+  <h2>우승컵 25개의 청백적</h2>
+  <p class="lead">1995년 12월 창단해 1996년 리그에 뛰어든 뒤, 아시아 정상에 두 번 올랐습니다. 옆으로 밀어 돌려 보세요.</p>
+  <div class="ringbox" id="ringbox"><div class="ring" id="ring"></div></div>
+  <div class="tot" id="tot"></div>
+  <div class="two rec"><div><h3>최다 출장</h3><div class="rows" id="ap"></div></div><div><h3>최다 득점</h3><div class="rows" id="gl"></div></div></div>
+  <h3>역대 감독</h3><ol class="mgr scroll" id="mgr"></ol>
+</div></section>
+
+<section class="band red" id="songs" data-p="cheer" data-s="응원곡"><div>
+  <h2>빅버드의 노래</h2>
+  <p class="lead">페이지에서 바로 나오는 곡은 두 가지입니다. 실제 서포터의 노래는 아래 목록에서 곡을 누르면 부르는 때, 원곡, 가사와 영상으로 가는 버튼이 열립니다.</p>
+  <div class="decks">
+    <article><h3>개선 행진곡</h3><p>선수들이 입장할 때 부르는 곡입니다. 원곡인 베르디의 오페라 ‘아이다’ 연주를 그대로 틀어 드립니다.</p><button class="solid" data-play="aida">듣기</button></article>
+    <article><h3>응원 북과 박수</h3><p>북, 박수, 관중 소리로 직접 만든 배경음입니다. 실제 경기장 녹음은 아닙니다.</p><button class="solid" data-play="drum">듣기</button></article>
+  </div>
+  <div class="songs" id="sl"></div>
+  <p class="note">행진곡 연주: 미국 해병대 군악대, 2002년 녹음, <a href="https://commons.wikimedia.org/wiki/File:Aida-Trompeten.ogg">퍼블릭 도메인</a>. 가사는 저작권이 있어 페이지에 옮겨 적지 않고, 전문이 있는 곳으로 바로 연결합니다. 곡 정보와 영상, 가사 링크는 <a href="https://namu.wiki/w/%EC%88%98%EC%9B%90%20%EC%82%BC%EC%84%B1%20%EB%B8%94%EB%A3%A8%EC%9C%99%EC%A6%88/%EC%9D%91%EC%9B%90%EA%B0%80">나무위키 응원가 문서</a>를 따랐습니다.</p>
+</div></section>
+
+<section class="band" id="bigbird" data-p="cheer" data-s="빅버드 직관"><div>
+  <h2>빅버드, 새의 날개 아래에서</h2>
+  <div class="two">
+    <div><h3>경기장 이야기</h3><ul class="plain">
+      <li><b>340m 날개</b>본부석 지붕은 날아오르는 새를 본떴고, 높이는 43m입니다. V자로 당긴 케이블이 지붕을 붙잡습니다.</li>
+      <li><b>빅버드 폭포</b>비가 오면 지붕에 고인 빗물이 떨어지는 장면을 팬들이 부르는 이름입니다.</li>
+      <li><b>장안문을 닮은 정문</b>수원 화성의 정문을 본떴습니다.</li>
+      <li><b>44,031석, 2층 관람석</b>2층 경사는 33.9도로 가팔라 경기장 전체가 잘 보입니다.</li>
+      <li><b>2002 월드컵 4경기</b>미국 3-2 포르투갈, 세네갈 3-3 우루과이, 코스타리카 2-5 브라질, 스페인과 아일랜드의 16강 승부차기가 여기서 열렸습니다.</li></ul></div>
+    <div><h3>직관 준비</h3><ul class="plain">
+      <li><b>지붕은 두 곳뿐</b>W석과 E석에만 있습니다. N석과 S석은 비옷을 챙기세요.</li>
+      <li><b>응원은 N석</b>서포터 프렌테 트리콜로의 자리입니다.</li>
+      <li><b>주차</b>경기일 승용차 3,000원으로 안내돼 있고, 큰 행사 날은 오후 1~2시쯤 만차가 잦다고 합니다. 2025년 7월 글 기준이라 가기 전에 확인하세요.</li>
+      <li><b>올해 분위기</b>개막전 24,071명은 K리그2 최다 관중 기록이었고, 승격을 확정한 날에는 23,135명이 함께했습니다.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band red" id="channels" data-p="channels"><div>
+  <h2>채널과 팬 사이트</h2>
+  <div class="ch" id="ch"></div>
+  <h3>선수 인스타그램</h3><div class="igs" id="igs"></div>
+  <p class="note">선수 계정은 나무위키 선수 문서에 적힌 링크입니다. 찾지 못한 선수는 비워 두었습니다.</p>
+</div></section>
+</main>
+<div class="bgm" id="bgm"><button id="bgmt" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="bgmi" fill="currentColor" d="M7 4v16l13-8z"/></svg><span id="bgmn">응원 BGM</span></button><input id="bgmv" type="range" min="0" max="100" value="60" aria-label="BGM 소리 크기"></div>
+<button class="up" id="up" aria-label="맨 위로" inert><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" d="M5 15l7-7 7 7"/></svg>맨 위로</button>
+<footer class="band"><div>
+  <p>구단과 관계없는 개인 팬 페이지입니다. 3D 경기장은 실제 빅버드의 특징을 살려 단순하게 그린 모형입니다.</p>
+  <details><summary>출처</summary><p id="srcs"></p></details>
+</div></footer>
+<script src="three.min.js"></script>
+<script src="matches.js"></script>
+<script src="store.js"></script>
+<script src="app.js"></script>
+<script src="tactics.js"></script>
+<script src="stadium.js"></script>
+<script src="bgm.js"></script><script src="app-only.js"></script>
+</body></html>

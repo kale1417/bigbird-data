@@ -1,0 +1,8 @@
+.live{margin-bottom:40px}
+.live h3{margin:0}
+.live #liveb{min-height:44px;padding:0 18px;border:2px solid currentColor;border-radius:22px;background:none;color:inherit;font:inherit;font-weight:700}
+.live #liveb:disabled{opacity:.5}
+.livel a{display:block;padding:14px 0;border-top:1px solid rgba(10,47,158,.2);color:inherit;text-decoration:none}
+.livel b{display:block;line-height:1.45}
+.livel small{opacity:.75}
+html,body{overflow-x:clip}
